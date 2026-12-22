@@ -210,32 +210,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -250,19 +263,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
   - name: ♻️ 自动选择
     type: url-test
     proxies:
@@ -432,32 +443,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -472,19 +496,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -660,32 +682,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -700,19 +735,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
   - name: 📲 电报信息
     type: select
     proxies:
@@ -884,32 +917,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -924,19 +970,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
@@ -1108,32 +1152,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -1148,19 +1205,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -1332,32 +1387,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -1372,19 +1440,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -1573,32 +1639,45 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - TW台湾
       - SG新加坡
       - SG新加坡
       - SG新加坡
       - SG新加坡
-      - SG新加坡
-      - PL波兰
       - PL波兰
       - NL荷兰
       - MX墨西哥
-      - MX墨西哥
       - KR韩国
       - KR韩国
-      - GB英国
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
+      - HK香港
       - GB英国
       - FR法国
-      - FR法国
+      - FI芬兰
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
@@ -1613,19 +1692,17 @@ proxy-groups:
       - AE阿拉伯
       - AE阿拉伯
       - AE阿拉伯
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
-      - 意大利
+      - AE阿拉伯
+      - AE阿拉伯
       - 意大利
       - 意大利
       - 伊朗
+      - 乌克兰
       - 瑞典
+      - 瑞典
+      - 瑞典
+      - 墨西哥
+      - 墨西哥
 rule-providers:
   LocalAreaNetwork:
     type: http
