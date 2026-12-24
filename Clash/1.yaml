@@ -44,6 +44,8 @@ proxy-groups:
     proxies:
       - ♻️ 自动选择
       - DIRECT
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -69,91 +71,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -165,52 +95,79 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
   - name: ♻️ 自动选择
     type: url-test
     proxies:
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -236,91 +193,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -332,49 +217,74 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -384,6 +294,8 @@ proxy-groups:
       - 🚀 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -409,91 +321,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -505,54 +345,81 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -578,91 +445,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -674,54 +469,81 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -747,91 +569,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -843,54 +593,81 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -916,91 +693,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -1012,49 +717,74 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -1077,6 +807,8 @@ proxy-groups:
       - 🚀 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
+      - AU澳大利亚
+      - AU澳大利亚
       - US美国
       - US美国
       - US美国
@@ -1102,91 +834,19 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - US美国
-      - UA乌克兰
-      - UA乌克兰
-      - UA乌克兰
-      - SG新加坡
-      - RU俄罗斯
       - RU俄罗斯
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - HK香港
-      - GB英国
-      - GB英国
-      - GB英国
       - GB英国
       - FR法国
       - FR法国
       - FR法国
-      - FR法国
-      - FR法国
-      - FI芬兰
-      - FI芬兰
       - FI芬兰
       - DE德国
       - DE德国
@@ -1198,49 +858,74 @@ proxy-groups:
       - DE德国
       - DE德国
       - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
-      - DE德国
       - CA加拿大
       - CA加拿大
       - CA加拿大
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - CA加拿大
-      - AU乌克兰
+      - 以色列
+      - 以色列
+      - 西班牙
+      - 西班牙
+      - 西班牙
+      - 墨西哥
+      - US美国
+      - US美国
+      - 芬兰
+      - 芬兰
+      - 芬兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
       - AE阿拉伯
-      - AE阿拉伯
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 以色列
-      - 土耳其
+      - 芬兰
+      - RU俄罗斯
+      - PL波兰
+      - PL波兰
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - US美国
+      - 瑞典
       - 瑞典
       - 墨西哥
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
-      - 芬兰
+      - GB英国
+      - DE德国
+      - CA加拿大
+      - CA加拿大
+      - CA加拿大
+      - AE阿拉伯
+      - AE阿拉伯
+      - AE阿拉伯
 rule-providers:
   LocalAreaNetwork:
     type: http
