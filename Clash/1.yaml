@@ -82,33 +82,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -128,25 +136,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
   - name: ♻️ 自动选择
     type: url-test
     proxies:
@@ -188,33 +185,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -234,25 +239,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -300,33 +294,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -346,25 +348,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
   - name: 📲 电报信息
     type: select
     proxies:
@@ -408,33 +399,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -454,25 +453,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
@@ -516,33 +504,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -562,25 +558,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
   - name: 🍎 苹果服务
     type: select
     proxies:
@@ -624,33 +609,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -670,25 +663,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -749,33 +731,41 @@ proxy-groups:
       - US美国
       - US美国
       - US美国
-      - SE瑞典
+      - US美国
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
+      - TR土耳其
       - RU俄罗斯
       - RU俄罗斯
       - RU俄罗斯
-      - RU俄罗斯
+      - RO罗马尼亚
       - PL波兰
       - PL波兰
       - PL波兰
       - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - PL波兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
-      - NL荷兰
       - NL荷兰
       - NL荷兰
       - JP日本
       - JP日本
+      - JP日本
+      - JP日本
+      - JP日本
       - HK香港
       - HK香港
-      - FR法国
+      - DE德国
+      - DE德国
       - DE德国
       - DE德国
       - DE德国
@@ -795,25 +785,14 @@ proxy-groups:
       - DE德国
       - DE德国
       - CA加拿大
-      - CA加拿大
-      - CA加拿大
+      - BR巴西
+      - AU澳大利亚
       - 乌克兰
       - 乌克兰
       - 瑞典
-      - 瑞典
-      - 马来西亚
-      - 马来西亚
       - 罗马尼亚
-      - 拉脱维亚
-      - 捷克
-      - 丹麦
+      - 芬兰
       - 巴西
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 奥地利
-      - 爱尔兰
 rule-providers:
   LocalAreaNetwork:
     type: http
